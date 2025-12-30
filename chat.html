@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Instagram Chat</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fafafa;
+    }
+
+    /* Header */
+    .chat-header {
+        background: #fff;
+        border-bottom: 1px solid #dbdbdb;
+        padding: 12px;
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        position: fixed;
+        top: 0;
+        width: 100%;
+    }
+
+    .back {
+        margin-right: 10px;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    /* Chat Area */
+    .chat-container {
+        padding: 70px 15px 80px;
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    .chat {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Message Bubbles */
+    .message {
+        max-width: 70%;
+        padding: 10px 14px;
+        border-radius: 18px;
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .received {
+        background-color: #efefef;
+        align-self: flex-start;
+        border-bottom-left-radius: 5px;
+    }
+
+    .sent {
+        background-color: #3797f0;
+        color: white;
+        align-self: flex-end;
+        border-bottom-right-radius: 5px;
+    }
+
+    /* Input Area */
+    .chat-input {
+        background: #fff;
+        border-top: 1px solid #dbdbdb;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .chat-input input {
+        flex: 1;
+        padding: 10px;
+        border-radius: 20px;
+        border: 1px solid #dbdbdb;
+        outline: none;
+    }
+
+    .send-btn {
+        margin-left: 10px;
+        color: #3797f0;
+        font-weight: bold;
+        cursor: pointer;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div class="chat-header">
+    <span class="back">←</span>
+    user_one
+</div>
+
+<!-- Messages -->
+<div class="chat-container">
+    <div class="chat">
+
+        <div class="message received">Hey 👋</div>
+        <div class="message sent">Hi! How are you?</div>
+
+        <div class="message received">I'm good 😊 What about you?</div>
+        <div class="message sent">Doing great!</div>
+
+        <div class="message received">What are you up to today?</div>
+        <div class="message sent">Just working on a small project 💻</div>
+
+        <div class="message received">Oh nice! Is it college related?</div>
+        <div class="message sent">Yes 😄 HTML and CSS practice</div>
+
+        <div class="message received">That’s cool! Instagram UI?</div>
+        <div class="message sent">Exactly 😂</div>
+
+        <div class="message received">Looks good already 👍</div>
+        <div class="message sent">Thanks! Still adding more features</div>
+
+        <div class="message received">Good luck! Let me know if you need help 😊</div>
+        <div class="message sent">Sure! Thanks a lot 🙌</div>
+
+    </div>
+</div>
+
+<!-- Input -->
+<div class="chat-input">
+    <input type="text" placeholder="Message...">
+    <div class="send-btn">Send</div>
+</div>
+
+</body>
+</html>
